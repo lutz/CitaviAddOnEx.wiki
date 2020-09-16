@@ -64,5 +64,5 @@ public override void OnLocalizing (MainForm mainForm)
 }
 ```
 
-The idea advantage is that the current scope is easilier visible.
+The advantage is that the current scope is easilier visible.
 
